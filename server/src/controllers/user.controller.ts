@@ -58,8 +58,8 @@ export const deleteAccount = async (
       return;
     }
 
-    // Cascade-delete the user's own data here once other models exist
-    if (user.avatarUrl) await deleteUserData(user);
+    // Cascade-delete everything the user owns, then the account itself
+    await deleteUserData(user);
     await User.deleteOne({ _id: user._id });
 
     clearAuthCookie(res);

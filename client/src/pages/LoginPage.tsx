@@ -78,6 +78,11 @@ export default function Login() {
                 onChange={(e) => setPassword(e.target.value)}
               />
             </label>
+            <div className="text-right text-sm">
+              <Link to="/forgot-password" className="link link-primary">
+                Forgot password?
+              </Link>
+            </div>
 
             <button
               type="submit"

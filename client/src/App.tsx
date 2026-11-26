@@ -8,6 +8,8 @@ import Profile from "./pages/ProfilePage";
 import Settings from "./pages/SettingsPage";
 import Signup from "./pages/SignUpPage";
 import VerifyEmail from "./pages/VerifyEmailPage";
+import ForgotPassword from "./pages/ForgotPasswordPage";
+import ResetPassword from "./pages/ResetPasswordPage";
 
 export default function App() {
   return (
@@ -17,6 +19,8 @@ export default function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<Signup />} />
       <Route path="/verify-email" element={<VerifyEmail />} />
+      <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="/reset-password" element={<ResetPassword />} />
 
       {/* Authenticated */}
       <Route element={<ProtectedRoute />}>
